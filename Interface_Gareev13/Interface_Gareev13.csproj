@@ -64,6 +64,8 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Classes\Users.cs" />
+    <Compile Include="Interfaces\IMessages.cs" />
+    <Compile Include="Interfaces\IUsers.cs" />
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
       <SubType>Code</SubType>
@@ -99,7 +101,6 @@
   <ItemGroup>
     <Folder Include="Elements\" />
     <Folder Include="Images\" />
-    <Folder Include="Interfaces\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
