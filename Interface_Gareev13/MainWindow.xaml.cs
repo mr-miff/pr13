@@ -20,9 +20,12 @@ namespace Interface_Gareev13
     /// </summary>
     public partial class MainWindow : Window
     {
+        public static MainWindow mainWindow;
         public MainWindow()
         {
             InitializeComponent();
+            mainWindow = this;
         }
+        public void SelectUser(Models.Users user) { }
     }
 }

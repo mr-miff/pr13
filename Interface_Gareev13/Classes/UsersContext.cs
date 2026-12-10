@@ -1,4 +1,5 @@
 ﻿using Interface_Gareev13.Interfaces;
+using Interface_Gareev13.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Interface_Gareev13.Classes
 {
-    public class UsersContext : Users, IUsers
+    public class UsersContext : Users
     {
         public List<Users> AllUsers;
 
